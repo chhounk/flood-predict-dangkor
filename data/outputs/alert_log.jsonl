@@ -859,3 +859,4 @@
 {"logged_at": "2026-12-06T15:02:12.167253+00:00", "alert_level": "CLEAR", "run_id": "2026-12-06T15:02:08Z", "mean_prob": 0.0, "max_prob": 0.0, "pct_l2": 0.0, "pct_l3": 0.0, "pct_l4": 0.0, "n_runs_checked": 6, "high_impact": false}
 {"logged_at": "2026-12-06T23:53:03.640427+00:00", "alert_level": "CLEAR", "run_id": "2026-12-06T23:49:48Z", "mean_prob": 0.0, "max_prob": 0.0, "pct_l2": 0.0, "pct_l3": 0.0, "pct_l4": 0.0, "n_runs_checked": 6, "high_impact": false}
 {"logged_at": "2026-12-07T05:45:15.149959+00:00", "alert_level": "CLEAR", "run_id": "2026-12-07T05:45:12Z", "mean_prob": 0.0, "max_prob": 0.033, "pct_l2": 0.0, "pct_l3": 0.0, "pct_l4": 0.0, "n_runs_checked": 6, "high_impact": false}
+{"logged_at": "2026-12-07T18:09:55.489082+00:00", "alert_level": "CLEAR", "run_id": "2026-12-07T18:09:52Z", "mean_prob": 0.006, "max_prob": 0.267, "pct_l2": 1.7, "pct_l3": 0.0, "pct_l4": 0.0, "n_runs_checked": 6, "high_impact": false}
